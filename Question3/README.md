@@ -1,0 +1,1 @@
+di program ini akan ada 3 inputan dan 2 array 3 inputan itu menentukan seberapa panjang barisan mahasiswa yang akan di bentuk dan input kedua berupa nama mahasiswa yang akan ada dalam barisan dan yang ketiga adalah inputan kesempatan mahasiswa untuk respin urutannya menggunakan urutan queue dan akan di ulang bila array nya barisannya sudah sampai ujung di ulang dari depan
